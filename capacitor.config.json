@@ -1,0 +1,8 @@
+{
+  "appId": "com.binishayush.app142",
+  "appName": "BINISHAYUSH 142",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
